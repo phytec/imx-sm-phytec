@@ -37,7 +37,7 @@
 
 /*==========================================================================*/
 /*!
- * @addtogroup BRD_SM_MX95LIBRA
+ * @addtogroup BRD_SM_IMX95_PHYFLEX_FPSC_G
  * @{
  *
  * @file
@@ -60,7 +60,7 @@
 /* Defines */
 
 /*! Board name string */
-#define BRD_SM_NAME  "Libra i.MX95"
+#define BRD_SM_NAME  "i.MX95 phyFLEX FPSC Gamma"
 
 /*! Board attributes */
 #define BRD_SM_ATTR  0x0

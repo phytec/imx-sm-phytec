@@ -3,4 +3,4 @@
 dox_log.txt
 .cache
 compile_commands.json
-configs/mx95libra/
+configs/imx95-phyflex-fpsc-g/
